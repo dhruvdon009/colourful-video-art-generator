@@ -1,0 +1,30 @@
+# Ignore personal input videos
+input/*
+!input/.gitkeep
+
+# Ignore generated output videos
+output/*
+!output/.gitkeep
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary and log files
+*.tmp
+*.log
+
